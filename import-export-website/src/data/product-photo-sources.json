@@ -1,0 +1,93 @@
+[
+  {
+    "key": "turmeric",
+    "url": "https://images.pexels.com/photos/4198714/pexels-photo-4198714.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+    "source": "https://www.pexels.com/photo/curcuma-powder-on-tablespoon-and-spilled-on-black-surface-4198714/",
+    "credit": "Kaboompics / Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "key": "cumin",
+    "url": "https://images.pexels.com/photos/15352081/pexels-photo-15352081.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "source": "https://www.pexels.com/photo/a-glass-bowl-with-cumin-15352081/",
+    "credit": "S R B S C A P E / Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "key": "coriander",
+    "url": "https://images.pexels.com/photos/35809381/pexels-photo-35809381.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "source": "https://www.pexels.com/photo/close-up-of-coriander-seeds-in-silver-spoon-35809381/",
+    "credit": "Marek Ruczaj / Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "key": "blackPepper",
+    "url": "https://images.pexels.com/photos/8559086/pexels-photo-8559086.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "source": "https://www.pexels.com/photo/black-peppercorns-in-macro-shot-photography-8559086/",
+    "credit": "Frank Cone / Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "key": "cardamom",
+    "url": "https://images.pexels.com/photos/9142634/pexels-photo-9142634.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "source": "https://www.pexels.com/photo/cardamom-pods-on-wooden-table-9142634/",
+    "credit": "Nidhin K S / Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "key": "redChilli",
+    "url": "https://images.pexels.com/photos/30387987/pexels-photo-30387987.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+    "source": "https://www.pexels.com/photo/vibrant-red-dried-chillies-in-jaipur-market-30387987/",
+    "credit": "Abhinav Sharma / Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "key": "chickpeas",
+    "url": "https://images.pexels.com/photos/34949284/pexels-photo-34949284.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "source": "https://www.pexels.com/photo/close-up-of-dry-chickpeas-texture-34949284/",
+    "credit": "Mustafa Akin / Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "key": "toorDal",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Split_pigeon_peas.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Split_pigeon_peas.jpg",
+    "credit": "BaluBFA12 / Wikimedia Commons",
+    "license": "CC0 1.0"
+  },
+  {
+    "key": "greenGram",
+    "url": "https://images.pexels.com/photos/18358654/pexels-photo-18358654.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "source": "https://www.pexels.com/photo/close-up-photo-of-a-pile-of-green-mung-beans-18358654/",
+    "credit": "Petr Ganaj / Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "key": "rajma",
+    "url": "https://images.pexels.com/photos/18233225/pexels-photo-18233225.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "source": "https://www.pexels.com/photo/wooden-bowl-of-brown-kidney-beans-on-a-table-18233225/",
+    "credit": "Aditya Bhatia / Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "key": "pomegranate",
+    "url": "https://images.pexels.com/photos/7033654/pexels-photo-7033654.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800",
+    "source": "https://www.pexels.com/photo/pomegranate-fruit-on-white-surface-7033654/",
+    "credit": "Tima Miroshnichenko / Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "key": "mango",
+    "url": "https://images.pexels.com/photos/7543212/pexels-photo-7543212.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "source": "https://www.pexels.com/photo/fresh-yellow-mangoes-7543212/",
+    "credit": "Daniel Dan / Pexels",
+    "license": "Pexels License"
+  },
+  {
+    "key": "grapes",
+    "url": "https://images.pexels.com/photos/27590229/pexels-photo-27590229.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "source": "https://www.pexels.com/photo/bunches-of-fresh-green-grapes-27590229/",
+    "credit": "Javeriya / Pexels",
+    "license": "Pexels License"
+  }
+]
